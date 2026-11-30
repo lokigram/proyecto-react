@@ -1,5 +1,5 @@
 import { Modal } from "./componentes/Modal.jsx";
-import { Tradicion } from "./componentes/tradicion.jsx";
+import { Tradicion } from "./componentes/Tradicion.jsx";
 import { useState } from "react";
 
 export function Principal() {
