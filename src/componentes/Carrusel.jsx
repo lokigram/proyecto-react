@@ -4,7 +4,6 @@ export function Carrusel() {
       id="carouselExampleAutoplaying"
       className="carousel slide"
       data-bs-ride="carousel"
-      style={{ width: "300px" }}
     >
       <div className="carousel-inner">
         <div className="carousel-item active">
