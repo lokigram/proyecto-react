@@ -4,7 +4,7 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import "bootstrap/dist/js/bootstrap.bundle.min.js";
 
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import { Principal } from "./principal.jsx";
+import { Principal } from "./Principal.jsx";
 import { Eventos } from "./Eventos.jsx";
 import { Navegador } from "./componentes/Navegador.jsx";
 

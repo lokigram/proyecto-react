@@ -1,4 +1,4 @@
-import { Modal } from "./componentes/Modal";
+import { Modal } from "./componentes/Modal.jsx";
 import { Tradicion } from "./componentes/tradicion.jsx";
 import { useState } from "react";
 
